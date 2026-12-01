@@ -35,7 +35,7 @@ export function PredictionOverlay({
   // raw i18n key of the current error, exposed via data-error-key for E2E
   const [errorKey, setErrorKey] = useState<string>('');
 
-  const showError = (key: string, options?: Record<string, unknown>) => {
+  const showError = (key: string, options: Record<string, unknown> = {}) => {
     setError(t(key, options));
     setErrorKey(key);
   };
