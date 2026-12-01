@@ -47,7 +47,7 @@ const ConfigureGame: React.FC<ConfigureGameProps> = ({ onStart }) => {
   // the active language.
   const [errorKey, setErrorKey] = useState<string | null>(null);
 
-  const showError = (key: string, options?: Record<string, unknown>) => {
+  const showError = (key: string, options: Record<string, unknown> = {}) => {
     setError(t(key, options));
     setErrorKey(key);
   };

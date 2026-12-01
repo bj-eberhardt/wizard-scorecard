@@ -63,7 +63,7 @@ export function ResultOverlay({
 
   // A correction reopens a round that already has stored result data. It should be
   // immediately submittable; the short anti-accidental-submit lock is for new rounds.
-  const showError = (key: string, options?: Record<string, unknown>) => {
+  const showError = (key: string, options: Record<string, unknown> = {}) => {
     setError(t(key, options));
     setErrorKey(key);
   };
